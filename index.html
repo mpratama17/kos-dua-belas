@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kos Dua Belas, kos putri di Sigura-gura Malang</title>
+<meta name="description" content="Kos putri 12 kamar di Sigura-gura, Malang. Lihat tipe kamar, harga, dan aturannya. Listrik, air, dan wifi sudah termasuk.">
+<!-- Usaha fiktif untuk demo: jangan diindeks. Hapus baris ini untuk situs klien. -->
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kos Dua Belas, kos putri di Sigura-gura Malang">
+<meta property="og:description" content="Pilih kuncinya, lihat kamarnya, lalu tanya lewat WhatsApp.">
+<meta property="og:image" content="https://kos-dua-belas.tamakarsadev.my.id/img/og.jpg">
+<meta name="theme-color" content="#e7f1eb">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2321563a'/><text x='16' y='23' font-family='Arial' font-weight='700' font-size='17' text-anchor='middle' fill='%23f7d154'>12</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@700;800&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#15291f; --soft:#4a6156; --board:#21563a; --board-deep:#174129;
+  --wall:#e7f1eb; --dado:#bdd8c9; --pink:#f6b7c1; --yellow:#f7d154; --brass:#c79b3b;
+  --gutter:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{font:400 1rem/1.6 Onest,system-ui,sans-serif;color:var(--ink);background:#fff}
+img{display:block;width:100%;object-fit:cover;border-radius:6px;outline:1px solid #0000001a;outline-offset:-1px}
+a{color:inherit;text-underline-offset:4px}
+h1,h2,h3{font-family:"Darker Grotesque",sans-serif;font-weight:800;line-height:.88;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(3.4rem,6.8vw,7rem)}
+h2{font-size:clamp(2.6rem,4.6vw,4.2rem)}
+h3{font-size:2.1rem}
+p{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:8px;background:var(--board);color:#fff;font-weight:600;text-decoration:none;transition:transform .15s ease-out,background-color .15s ease-out}
+.btn:hover{background:var(--board-deep)}
+.btn:active{transform:scale(.96)}
+
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:32px;padding:12px var(--gutter);background:var(--wall)}
+.brand{margin-right:auto;font:800 1.75rem/1 "Darker Grotesque",sans-serif;letter-spacing:-.02em;text-decoration:none}
+nav{display:flex;gap:28px}
+nav a{padding:10px 0;text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+
+/* Tembok dua warna, seperti cat tembok kos */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center;grid-template-rows:1fr auto;min-height:min(calc(100svh - 72px),820px);padding:20px var(--gutter) 0;background:var(--wall)}
+.hero p{max-width:42ch;margin-top:26px;font-size:1.2rem}
+.hero .count{margin-top:18px;font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn.quiet{background:none;color:var(--ink);box-shadow:0 0 0 1.5px var(--board) inset}
+.btn.quiet:hover{background:var(--dado)}
+/* Pita bawah tembok: fakta yang paling sering ditanyakan */
+.facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:20px clamp(20px,3vw,44px);margin:0 calc(var(--gutter)*-1);padding:22px var(--gutter);list-style:none;background:var(--dado)}
+.facts li{display:grid;grid-template-columns:28px 1fr;gap:0 14px;align-content:start;align-items:center;line-height:1.4}
+.facts svg{grid-row:span 2;width:28px;height:28px;fill:none;stroke:var(--board);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.facts b{font-weight:600}
+.facts span{font-size:.95rem}
+
+.board{padding:12px;border-radius:20px;background:var(--board);box-shadow:0 1px 0 #ffffff40 inset,0 2px 4px #0d2a1a33,0 12px 20px -8px #0d2a1a40,0 32px 48px -24px #0d2a1a99}
+.hooks{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.hook{position:relative;padding:222px 4px 16px;line-height:1.35;border:0;border-radius:8px;background:none;transition:background-color .15s ease-out,box-shadow .15s ease-out;color:#fff;font:inherit;cursor:pointer}
+.hook:hover,.hook[aria-pressed=true]{background:var(--board-deep)}
+.hook[aria-pressed=true]{box-shadow:0 0 0 2px var(--yellow) inset}
+.hook:focus-visible{outline-color:#fff;outline-offset:-4px}
+.hook::before{content:"";position:absolute;z-index:1;left:50%;top:16px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3cf,var(--brass) 60%,#7c5c18)}
+.hook svg{position:absolute;left:50%;top:12px;width:156px;height:208px;margin-left:-78px;transform-origin:50% 11px;filter:drop-shadow(4px 7px 4px #0a2014a0);animation:settle 1.6s ease-out both}
+.hook:hover svg,.hook[aria-pressed=true] svg{animation:sway .9s ease-out}
+.hook b{display:block;font:800 1.9rem/1 "Darker Grotesque",sans-serif;letter-spacing:-.01em}
+.hook span{color:#dcebe2;font-size:.95rem;font-variant-numeric:tabular-nums}
+.hook[aria-pressed=true]:focus-visible{box-shadow:none}
+@keyframes settle{0%{transform:rotate(13deg)}30%{transform:rotate(-8deg)}60%{transform:rotate(4deg)}80%{transform:rotate(-2deg)}100%{transform:none}}
+@keyframes sway{0%{transform:none}25%{transform:rotate(9deg)}55%{transform:rotate(-6deg)}80%{transform:rotate(2deg)}100%{transform:none}}
+
+.picked{display:grid;grid-template-columns:190px 1fr;gap:20px;align-items:center;min-height:164px;margin-top:12px;padding:10px;border-radius:10px;background:#fff}
+.picked>*{animation:swap .2s ease-out}
+@keyframes swap{from{opacity:0;transform:translateY(4px)}}
+.picked img{height:144px}
+.picked h2{font-size:1.9rem}
+.picked p{margin:6px 0 10px;max-width:none;font-size:.95rem;line-height:1.45;font-variant-numeric:tabular-nums}
+.picked .btn{min-height:44px;padding:8px 18px}
+
+section{padding:clamp(56px,6vw,88px) var(--gutter) 0}
+section>p{max-width:58ch;margin-top:16px;color:var(--soft);font-size:1.08rem}
+.types{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,44px);margin-top:44px}
+.types img{aspect-ratio:4/3;margin-bottom:20px}
+.types h3{display:flex;align-items:center;gap:12px}
+.types h3::before{content:"";width:18px;height:26px;border-radius:4px;background:var(--tag);box-shadow:0 0 0 1px #15291f40}
+.price{margin:10px 0 14px;font-size:1.2rem;font-weight:600;font-variant-numeric:tabular-nums}
+dl.spec div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid #d5e2da}
+dl.spec dt{color:var(--soft)}
+dl.spec dd{text-align:right;font-weight:500;font-variant-numeric:tabular-nums}
+.ask{margin-top:18px}
+
+.shared{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,3vw,44px);margin-top:44px}
+.shared img{height:clamp(260px,38vw,540px)}
+.shared p{margin-top:14px;max-width:52ch}
+.shared b{font-weight:600}
+
+.rules{margin-top:clamp(56px,6vw,88px);padding-block:clamp(56px,6vw,80px);background:var(--pink)}
+.rules dl{display:grid;grid-template-columns:repeat(3,1fr);gap:36px clamp(24px,4vw,64px);margin-top:44px}
+.rules dt{font:800 1.75rem/1 "Darker Grotesque",sans-serif;letter-spacing:-.01em}
+.rules dd{margin-top:8px;max-width:36ch}
+
+.place{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.place img{height:clamp(300px,40vw,560px)}
+.place .spec{margin-top:28px}
+.place p{margin-top:16px;color:var(--soft)}
+
+.visit{display:flex;flex-wrap:wrap;gap:28px;align-items:end;justify-content:space-between;margin-top:clamp(56px,6vw,88px);padding-block:64px;background:var(--yellow)}
+.visit p{margin-top:18px;color:var(--ink)}
+footer{padding:32px var(--gutter);background:var(--board-deep);color:#dcebe2;font-size:.9rem}
+footer{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}
+footer p{max-width:75ch}
+
+@media(max-width:940px){
+  nav{display:none}
+  .hero{grid-template-columns:minmax(0,1fr);grid-template-rows:none;min-height:0}
+  .facts{grid-template-columns:1fr 1fr}
+  .types,.shared,.place{grid-template-columns:minmax(0,1fr)}
+  .rules dl{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+  .board{padding:8px;border-radius:18px}
+  .hook{padding-top:166px}
+  .hook svg{width:114px;height:152px;margin-left:-57px}
+  .hook b{font-size:1.55rem}
+  .hook span{font-size:.85rem}
+  .picked{grid-template-columns:104px 1fr;gap:14px}
+  .facts{grid-template-columns:1fr;gap:16px}
+  .rules dl{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hook svg,.picked>*{animation:none!important}.btn,.hook{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#papan">Kos Dua Belas</a>
+  <nav aria-label="Utama"><a href="#kamar">Kamar</a><a href="#bersama">Ruang bersama</a><a href="#aturan">Aturan</a><a href="#lokasi">Lokasi</a></nav>
+  <a class="btn" data-wa="Halo, saya mau survei Kos Dua Belas. Bisa hari apa?">Atur survei</a>
+</header>
+
+<main>
+<div class="hero" id="papan">
+  <div>
+    <h1>Pilih kuncinya, tanya kamarnya.</h1>
+    <p>Kos putri dua belas kamar di Sigura-gura, Malang. Kasur, meja belajar, dan lemari sudah ada, tinggal bawa koper.</p>
+    <p class="count" id="count"></p>
+    <div class="actions"><a class="btn" data-wa="Halo, saya mau survei Kos Dua Belas. Bisa hari apa?">Atur survei</a><a class="btn quiet" href="#kamar">Bandingkan kamar</a></div>
+  </div>
+  <div class="board">
+    <div id="hooks" role="group" class="hooks" aria-label="Papan kunci, pilih tipe kamar"></div>
+    <div class="picked" id="picked" aria-live="polite"></div>
+  </div>
+  <ul class="facts">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg><b>Tanpa tagihan tambahan</b><span>Listrik, air, dan wifi termasuk</span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><b>Dekat kampus</b><span>5 menit jalan kaki ke ITN</span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="2" width="18" height="20" rx="2"/><circle cx="12" cy="13" r="5"/><path d="M6 6h3M17 6h.01"/></svg><b>Cuci dan masak sendiri</b><span>Ada mesin cuci dan dapur</span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><b>Gerbang tutup jam 22.00</b><span>Pulang malam, kabari penjaga</span></li>
+  </ul>
+</div>
+
+<section id="kamar">
+  <h2>Satu lantai, satu tipe kamar</h2>
+  <p>Semua kamar sudah ada kasur, meja belajar, lemari, dan jendela ke luar. Bedanya di ukuran, kamar mandi, dan AC.</p>
+  <div class="types" id="types"></div>
+</section>
+
+<section id="bersama">
+  <h2>Yang dipakai bareng</h2>
+  <div class="shared">
+    <div><img src="img/dapur.webp" alt="Dapur dengan lemari hijau, kompor, dan bak cuci" loading="lazy">
+      <p><b>Dapur di lantai 1.</b> Kompor, kulkas, dan galon tersedia. Tiap kamar dapat satu rak kulkas sendiri.</p></div>
+    <div><img src="img/jemuran.webp" alt="Jemuran di atap dengan langit biru" loading="lazy">
+      <p><b>Jemuran di atap.</b> Ada dua mesin cuci, gratis dipakai kapan saja sebelum jam 21.00.</p></div>
+  </div>
+</section>
+
+<section class="rules" id="aturan">
+  <h2>Aturan yang perlu kamu tahu dari awal</h2>
+  <dl>
+    <div><dt>Gerbang tutup jam 22.00</dt><dd>Pulang lebih malam tetap bisa. Kabari penjaga sebelum jam 21.00.</dd></div>
+    <div><dt>Tamu sampai jam 21.00</dt><dd>Tamu perempuan boleh ke kamar. Tamu laki-laki di teras depan.</dd></div>
+    <div><dt>Satu kamar satu orang</dt><dd>Keluarga boleh menginap paling lama dua malam, tanpa biaya.</dd></div>
+    <div><dt>Deposit kembali utuh</dt><dd>Dikembalikan paling lambat 7 hari setelah keluar, dipotong hanya kalau ada kerusakan.</dd></div>
+    <div><dt>Bayar tiap tanggal masuk</dt><dd>Masuk tanggal 12, berarti bayar tiap tanggal 12. Minimal sewa tiga bulan.</dd></div>
+    <div><dt>Belum bisa bawa hewan</dt><dd>Merokok juga hanya boleh di luar gerbang.</dd></div>
+  </dl>
+</section>
+
+<section class="place" id="lokasi">
+  <img src="img/jalan.webp" alt="Rumah beratap genteng di jalan perumahan yang teduh" loading="lazy">
+  <div>
+    <h2>Masuk gang, jadi tidak bising</h2>
+    <p>Parkir motor ada di dalam gerbang, dengan CCTV di pintu masuk.</p>
+    <dl class="spec">
+      <div><dt>ITN Malang</dt><dd>5 menit jalan kaki</dd></div>
+      <div><dt>Universitas Brawijaya</dt><dd>8 menit naik motor</dd></div>
+      <div><dt>Universitas Negeri Malang</dt><dd>9 menit naik motor</dd></div>
+      <div><dt>Minimarket</dt><dd>3 menit jalan kaki</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="visit">
+  <div><h2>Lihat dulu, baru putuskan</h2><p>Survei bisa tiap hari jam 09.00 sampai 17.00. Tidak perlu bayar apa pun.</p></div>
+  <a class="btn" data-wa="Halo, saya mau survei Kos Dua Belas. Bisa hari apa?">Atur survei</a>
+</section>
+</main>
+
+<footer><p>Contoh desain. Kos Dua Belas tidak nyata, dan semua harga, jarak, serta aturan di halaman ini hanya contoh. Foto ilustrasi dari Unsplash.</p><p>Dibuat oleh <a href="https://tamakarsadev.my.id/">Tamakarsa Dev</a></p></footer>
+
+<script>
+const WA = ''; // nomor pemilik, format 628xxx. Kosong = WhatsApp meminta pilih kontak sendiri.
+const DEPOSIT = 500000;
+const types = [ // urutan = lantai 1, 2, 3
+  {nama:'Ringkas', harga:950000,  ukuran:'2,5 × 3 m', tag:'2,5×3', mandi:'Bersama, 1 untuk 2 kamar', dingin:'Kipas angin', img:'ringkas', alt:'Kamar kecil terang dengan kasur single dan jendela', warna:'#ffffff'},
+  {nama:'Standar', harga:1250000, ukuran:'3 × 3,5 m', tag:'3×3,5', mandi:'Di dalam kamar',           dingin:'Kipas angin', img:'standar', alt:'Kamar dengan kasur berseprai hijau dan meja belajar di dekat jendela', warna:'#f6b7c1'},
+  {nama:'Luas',    harga:1650000, ukuran:'3 × 5 m', tag:'3×5',   mandi:'Di dalam, air hangat',     dingin:'AC',          img:'luas',    alt:'Kamar panjang dengan AC, meja kerja kayu, dan rak buku', warna:'#f7d154'},
+];
+const $ = id => document.getElementById(id);
+const rp = n => 'Rp' + n.toLocaleString('id-ID');
+const wa = teks => `https://wa.me/${WA}?text=${encodeURIComponent(teks)}`;
+const kunci = t => `<svg viewBox="0 0 84 112" aria-hidden="true">
+  <circle cx="42" cy="16" r="11" fill="none" stroke="#d9dedb" stroke-width="2.5"/>
+  <g transform="rotate(14 38 26)" fill="#c79b3b"><path fill-rule="evenodd" d="M38 24a13 13 0 0 1 4 25.400V90l-4 5-4-5v-5l-6-2v-5l6-1v-4l-5-2v-5l5-1V49.400A13 13 0 0 1 38 24Zm0 5a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="M39.500 50v40" stroke="#f0d58c" stroke-width="1.500"/></g>
+  <g transform="rotate(-9 46 26)"><path fill="${t.warna}" fill-rule="evenodd" d="M46 24h8l11 10v38a5 5 0 0 1-5 5H40a5 5 0 0 1-5-5V34l11-10Zm4 4a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/>
+  <text x="50" y="60" text-anchor="middle" font-family="Darker Grotesque,Arial" font-weight="800" font-size="10.5" fill="#15291f">${t.tag}</text></g></svg>`;
+
+$('hooks').innerHTML = types.map((t, i) => `<button class="hook" data-i="${i}" aria-pressed="false">${kunci(t)}<b>${t.nama}</b><span>${rp(t.harga)}</span></button>`).join('');
+$('count').textContent = `Mulai ${rp(Math.min(...types.map(t => t.harga)))} per bulan.`;
+
+const tanya = t => `<a class="btn" href="${wa(`Halo, tipe ${t.nama} di Kos Dua Belas masih ada yang kosong?`)}" target="_blank" rel="noopener">Tanya tipe ${t.nama}</a>`;
+
+function pilih(i) {
+  const t = types[i];
+  document.querySelectorAll('.hook').forEach(b => b.setAttribute('aria-pressed', b.dataset.i == i));
+  $('picked').innerHTML = `<img src="img/${t.img}.webp" alt="${t.alt}"><div><h2>${t.nama}, ${t.ukuran}</h2>
+    <p>Kamar mandi: ${t.mandi.toLowerCase()}<br>${t.dingin}, <b>${rp(t.harga)}</b> per bulan</p>${tanya(t)}</div>`;
+}
+$('hooks').onclick = e => {
+  const b = e.target.closest('.hook');
+  if (b) { pilih(+b.dataset.i); $('picked').scrollIntoView({block: 'nearest'}); }
+};
+pilih(1);
+
+$('types').innerHTML = types.map((t, l) => {
+  return `<article style="--tag:${t.warna}"><img src="img/${t.img}.webp" alt="${t.alt}" loading="lazy"><h3>${t.nama}</h3>
+  <p class="price">${rp(t.harga)} per bulan</p><dl class="spec">
+  <div><dt>Lantai</dt><dd>${l + 1}</dd></div><div><dt>Ukuran</dt><dd>${t.ukuran}</dd></div><div><dt>Kamar mandi</dt><dd>${t.mandi}</dd></div><div><dt>Pendingin</dt><dd>${t.dingin}</dd></div>
+  <div><dt>Deposit</dt><dd>${rp(DEPOSIT)}</dd></div><div><dt>Total bayar saat masuk</dt><dd>${rp(t.harga + DEPOSIT)}</dd></div></dl>
+  <p class="ask">${tanya(t)}</p></article>`;
+}).join('');
+
+types.forEach(t => { new Image().src = `img/${t.img}.webp`; }); // supaya foto panel tidak berkedip saat ganti tipe
+
+document.querySelectorAll('[data-wa]').forEach(a => { a.href = wa(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener'; });
+</script>
+</body>
+</html>
